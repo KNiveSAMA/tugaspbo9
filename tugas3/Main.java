@@ -1,0 +1,24 @@
+package tugas3;
+
+class Kubus {
+    private double sisi;
+
+    // constructor
+    public Kubus(double sisi) {
+        this.sisi = sisi;
+    }
+
+    public double hitungVolume() {
+        return sisi * sisi * sisi;
+    }
+}
+
+
+public class Main {
+    public static void main(String[] args) {
+
+        Kubus kubus = new Kubus(5);
+
+        System.out.println("Volume Kubus = " + kubus.hitungVolume());
+    }
+}
